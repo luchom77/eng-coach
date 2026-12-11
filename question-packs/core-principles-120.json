@@ -1,0 +1,1804 @@
+{
+ "questions": [
+  {
+   "id": "L2-M-01",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Statics and equilibrium",
+   "question": "A 50 kg crate hangs motionless from a single rope. What is the tension in the rope? (g = 9.81 m/s²)",
+   "options": [
+    "490.5 N",
+    "50 N",
+    "981 N",
+    "245 N"
+   ],
+   "correct_index": 0,
+   "explanation": "The crate is in equilibrium, so the rope force balances the weight: T = m g = 50 × 9.81 = 490.5 N. 50 is the mass in kg, not a force, and doubling or halving the weight has no basis here."
+  },
+  {
+   "id": "L2-M-02",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Statics and equilibrium",
+   "question": "A uniform beam rests on two supports at its ends. A 200 N load acts exactly at midspan, and the beam's own weight is negligible. What is the reaction at each support?",
+   "options": [
+    "100 N",
+    "200 N",
+    "50 N",
+    "400 N"
+   ],
+   "correct_index": 0,
+   "explanation": "By symmetry the supports share the load equally, and the vertical forces must sum to zero: R + R = 200 N, so each reaction is 100 N. Each support does not carry the full load."
+  },
+  {
+   "id": "L2-M-03",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Statics and equilibrium",
+   "question": "A body is acted on by a 30 N force pointing east and a 40 N force pointing north. What single force, in magnitude, must be added to keep the body in equilibrium?",
+   "options": [
+    "50 N",
+    "70 N",
+    "10 N",
+    "35 N"
+   ],
+   "correct_index": 0,
+   "explanation": "The two forces are perpendicular, so their resultant is √(30² + 40²) = 50 N. The balancing force has the same magnitude in the opposite direction. Adding the magnitudes (70 N) only works for forces in a line."
+  },
+  {
+   "id": "L2-M-04",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Statics and equilibrium",
+   "question": "Which set of conditions must hold for a rigid body to be in static equilibrium in a plane?",
+   "options": [
+    "The sum of forces in x is zero, the sum of forces in y is zero, and the sum of moments is zero",
+    "The sum of forces in x and in y must both be zero, and no moment condition is needed",
+    "The sum of moments about a single point must be zero, and the forces can be ignored",
+    "The body must be free of every external force and every moment at the same time"
+   ],
+   "correct_index": 0,
+   "explanation": "A planar rigid body needs both translational and rotational balance: ΣFx = 0, ΣFy = 0 and ΣM = 0 about any point. Zero net force alone still allows a spinning couple, and a body can be in equilibrium with several forces acting."
+  },
+  {
+   "id": "L2-M-05",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Statics and equilibrium",
+   "question": "A 1000 N load is held by two identical cables, each at 30° above the horizontal, one on each side of the load. What is the tension in each cable?",
+   "options": [
+    "1000 N",
+    "500 N",
+    "866 N",
+    "2000 N"
+   ],
+   "correct_index": 0,
+   "explanation": "Vertical balance: 2 T sin 30° = 1000, and sin 30° = 0.5, so T = 1000 N. The shallow angle makes each cable carry as much as the whole load. 500 N would be the answer for cables hanging at 90°, and 866 N uses cos 30° by mistake."
+  },
+  {
+   "id": "L2-M-06",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Moments and torque",
+   "question": "A 0.3 m wrench is pulled with a 150 N force perpendicular to its handle. What torque is applied to the bolt?",
+   "options": [
+    "45 N·m",
+    "500 N·m",
+    "450 N·m",
+    "0.002 N·m"
+   ],
+   "correct_index": 0,
+   "explanation": "Torque = force × perpendicular distance = 150 × 0.3 = 45 N·m. Dividing (500 or 0.002) gives the wrong quantity, and 450 N·m is a factor-of-ten slip."
+  },
+  {
+   "id": "L2-M-07",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Moments and torque",
+   "question": "The same 150 N force is applied to the 0.3 m wrench, but at 30° to the handle instead of 90°. What is the torque?",
+   "options": [
+    "22.5 N·m",
+    "45 N·m",
+    "39 N·m",
+    "90 N·m"
+   ],
+   "correct_index": 0,
+   "explanation": "Only the component perpendicular to the handle makes torque: T = F r sin θ = 150 × 0.3 × sin 30° = 22.5 N·m. Using cos 30° gives 39 N·m, and ignoring the angle gives 45 N·m."
+  },
+  {
+   "id": "L2-M-08",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Moments and torque",
+   "question": "A 40 kg child sits 2 m from the pivot of a seesaw. How far from the pivot must a 25 kg child sit on the other side to balance it?",
+   "options": [
+    "3.2 m",
+    "1.25 m",
+    "2.0 m",
+    "1.6 m"
+   ],
+   "correct_index": 0,
+   "explanation": "Balance needs equal moments: 40 × 2 = 25 × x, so x = 80 / 25 = 3.2 m. The lighter child has to sit further out. 1.25 m results from dividing the wrong way round."
+  },
+  {
+   "id": "L2-M-09",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Moments and torque",
+   "question": "Two equal and opposite parallel forces of 50 N act 0.2 m apart (a couple). What is the moment of the couple?",
+   "options": [
+    "10 N·m",
+    "100 N·m",
+    "0 N·m",
+    "5 N·m"
+   ],
+   "correct_index": 0,
+   "explanation": "The moment of a couple is one force times the perpendicular distance between them: 50 × 0.2 = 10 N·m. Their net force is zero, but the net moment is not, and it is the same about every point."
+  },
+  {
+   "id": "L2-M-10",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Moments and torque",
+   "question": "A motor delivers 20 N·m of torque at an angular speed of 150 rad/s. What mechanical power does it deliver?",
+   "options": [
+    "3000 W",
+    "7.5 W",
+    "170 W",
+    "3 W"
+   ],
+   "correct_index": 0,
+   "explanation": "Rotational power is torque times angular speed: P = T ω = 20 × 150 = 3000 W (3 kW). Adding the two numbers or dividing them does not give a power."
+  },
+  {
+   "id": "L2-M-11",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Friction",
+   "question": "A 20 kg block rests on a horizontal floor. The coefficient of static friction is 0.4. What is the smallest horizontal force that will start it moving? (g = 9.81 m/s²)",
+   "options": [
+    "78.5 N",
+    "196.2 N",
+    "8 N",
+    "49.1 N"
+   ],
+   "correct_index": 0,
+   "explanation": "Maximum static friction = μs N, and on a horizontal floor N = m g = 20 × 9.81 = 196.2 N, so the force is 0.4 × 196.2 ≈ 78.5 N. 196.2 N is the weight itself, and 8 is just μ × mass without g."
+  },
+  {
+   "id": "L2-M-12",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Friction",
+   "question": "How does the kinetic friction force on a sliding block usually compare with the maximum static friction force for the same surfaces?",
+   "options": [
+    "Kinetic friction is usually slightly lower",
+    "Kinetic friction is usually far higher than static",
+    "They are always exactly equal in size",
+    "Kinetic friction drops to zero once sliding starts"
+   ],
+   "correct_index": 0,
+   "explanation": "Once surfaces slip, the friction force typically drops a little, which is why it takes more effort to start a heavy box moving than to keep it moving. The two are not equal in general, and sliding friction is not zero."
+  },
+  {
+   "id": "L2-M-13",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Friction",
+   "question": "A block rests on an inclined plane. The coefficient of static friction is 0.5. At roughly what incline angle does the block begin to slip?",
+   "options": [
+    "26.6°",
+    "30.0°",
+    "0.5°",
+    "63.4°"
+   ],
+   "correct_index": 0,
+   "explanation": "At the point of slipping, tan θ = μs, so θ = arctan 0.5 ≈ 26.6°. The mass does not matter. 63.4° is the complementary angle (arctan 2), which would apply if the ratio were inverted."
+  },
+  {
+   "id": "L2-M-14",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Friction",
+   "question": "In the simple Coulomb model of dry friction, how does the friction force depend on the contact area between the two surfaces?",
+   "options": [
+    "It does not depend on the contact area, only on the normal force and the coefficient",
+    "It is directly proportional to the contact area, so larger faces give more friction",
+    "It is inversely proportional to the contact area, so larger faces give less friction",
+    "It depends only on the speed of sliding and not on the load"
+   ],
+   "correct_index": 0,
+   "explanation": "Coulomb friction is F = μ N: more contact area means the load is spread over more points, so the total friction is unchanged. That is why a brick has about the same friction on its large and small faces."
+  },
+  {
+   "id": "L2-M-15",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Friction",
+   "question": "A car brakes with all wheels locked on a road where the friction coefficient is 0.8. It travels at 20 m/s. About how far does it skid before stopping? (g = 9.81 m/s²)",
+   "options": [
+    "25.5 m",
+    "51.0 m",
+    "20.4 m",
+    "12.7 m"
+   ],
+   "correct_index": 0,
+   "explanation": "Deceleration = μ g = 7.85 m/s². From v² = 2 a d, d = v² / (2 μ g) = 400 / 15.7 ≈ 25.5 m. Leaving out the factor 2 doubles the distance, and halving it gives 12.7 m."
+  },
+  {
+   "id": "L2-M-16",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Stress and strain",
+   "question": "A round steel rod of 10 mm diameter carries a tensile force of 7854 N. What is the tensile stress?",
+   "options": [
+    "100 MPa",
+    "25 MPa",
+    "78.5 MPa",
+    "400 MPa"
+   ],
+   "correct_index": 0,
+   "explanation": "Area = π d² / 4 = π × 0.005² ≈ 7.854 × 10⁻⁵ m². Stress = F / A = 7854 / 7.854 × 10⁻⁵ = 100 × 10⁶ Pa = 100 MPa. Using the diameter as if it were the radius gives 25 MPa."
+  },
+  {
+   "id": "L2-M-17",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Stress and strain",
+   "question": "A 2 m long bar stretches by 1 mm under load. What is the strain?",
+   "options": [
+    "0.0005",
+    "0.5",
+    "0.002",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "Strain = extension / original length = 0.001 m / 2 m = 0.0005. It is dimensionless. Multiplying instead of dividing gives 0.002, and leaving the units mixed gives 0.5 or 2."
+  },
+  {
+   "id": "L2-M-18",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Stress and strain",
+   "question": "Steel has a Young's modulus of 200 GPa. A steel bar is stressed to 150 MPa, within its elastic range. What strain does this cause?",
+   "options": [
+    "0.00075",
+    "0.0075",
+    "0.075",
+    "1333"
+   ],
+   "correct_index": 0,
+   "explanation": "Hooke's law: strain = stress / E = 150 × 10⁶ / 200 × 10⁹ = 0.00075. 1333 is E divided by stress, which is the inverted ratio, and the other values are decimal-place slips."
+  },
+  {
+   "id": "L2-M-19",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Stress and strain",
+   "question": "A material yields at 250 MPa. In service the working stress is 100 MPa. What is the factor of safety against yielding?",
+   "options": [
+    "2.5",
+    "0.4",
+    "150",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "Factor of safety = yield strength / working stress = 250 / 100 = 2.5. A value below 1 (like 0.4) would mean the part has already failed, and 150 is just the difference between the two stresses."
+  },
+  {
+   "id": "L2-M-20",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Stress and strain",
+   "question": "A 12 mm diameter bolt in single shear carries a shear force of 5000 N. What is the average shear stress in the bolt?",
+   "options": [
+    "44.2 MPa",
+    "11.1 MPa",
+    "34.7 MPa",
+    "88.4 MPa"
+   ],
+   "correct_index": 0,
+   "explanation": "Shear area = π d² / 4 = π × 0.006² ≈ 1.131 × 10⁻⁴ m². Stress = 5000 / 1.131 × 10⁻⁴ ≈ 44.2 MPa. 88.4 MPa results from using only half the area, and 34.7 MPa comes from using d² instead of the circle's area."
+  },
+  {
+   "id": "L2-M-21",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Kinematics: equations of motion",
+   "question": "A car starts from rest and accelerates uniformly at 3 m/s² for 5 s. How far does it travel in that time?",
+   "options": [
+    "37.5 m",
+    "75 m",
+    "15 m",
+    "18.75 m"
+   ],
+   "correct_index": 0,
+   "explanation": "With constant acceleration from rest, s = ½ a t² = 0.5 × 3 × 25 = 37.5 m. 15 m is the final speed, not a distance, and 75 m forgets the factor ½."
+  },
+  {
+   "id": "L2-M-22",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Kinematics: equations of motion",
+   "question": "A stone is dropped from rest and falls 20 m. How long does the fall take, ignoring air resistance? (g = 9.81 m/s²)",
+   "options": [
+    "2.02 s",
+    "4.08 s",
+    "1.43 s",
+    "10.2 s"
+   ],
+   "correct_index": 0,
+   "explanation": "From s = ½ g t², t = √(2 s / g) = √(40 / 9.81) ≈ 2.02 s. 4.08 is the value before taking the square root, and 1.43 forgets the factor 2 inside the root."
+  },
+  {
+   "id": "L2-M-23",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Kinematics: equations of motion",
+   "question": "A ball is thrown straight up at 20 m/s. What maximum height does it reach, ignoring air resistance? (g = 9.81 m/s²)",
+   "options": [
+    "20.4 m",
+    "40.7 m",
+    "2.04 m",
+    "10.2 m"
+   ],
+   "correct_index": 0,
+   "explanation": "At the top the speed is zero, so v² = 2 g h and h = v² / (2 g) = 400 / 19.62 ≈ 20.4 m. 40.7 m forgets the 2 in the denominator, and 2.04 m divides by 10 g by mistake."
+  },
+  {
+   "id": "L2-M-24",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Kinematics: equations of motion",
+   "question": "A train travelling at 30 m/s brakes uniformly and stops in 300 m. What is its deceleration?",
+   "options": [
+    "1.5 m/s²",
+    "0.1 m/s²",
+    "3.0 m/s²",
+    "0.5 m/s²"
+   ],
+   "correct_index": 0,
+   "explanation": "From v² = 2 a s, a = v² / (2 s) = 900 / 600 = 1.5 m/s². Without the factor 2 you would get 3.0 m/s², and 0.1 is simply the ratio of distance to speed, which is a time."
+  },
+  {
+   "id": "L2-M-25",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Kinematics: equations of motion",
+   "question": "A vehicle drives 60 km at 30 km/h, then another 60 km at 60 km/h. What is its average speed for the whole 120 km?",
+   "options": [
+    "40 km/h",
+    "45 km/h",
+    "50 km/h",
+    "30 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "Average speed is total distance over total time. The times are 2 h and 1 h, so 120 km / 3 h = 40 km/h. The simple mean of the two speeds (45 km/h) is wrong because more time is spent at the slower speed."
+  },
+  {
+   "id": "L2-M-26",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Work, energy and conservation",
+   "question": "A 1000 kg car travels at 20 m/s. What is its kinetic energy?",
+   "options": [
+    "200 kJ",
+    "400 kJ",
+    "20 kJ",
+    "2000 kJ"
+   ],
+   "correct_index": 0,
+   "explanation": "Kinetic energy = ½ m v² = 0.5 × 1000 × 400 = 200 000 J = 200 kJ. Forgetting the ½ doubles the answer to 400 kJ, and speed is squared, not just multiplied."
+  },
+  {
+   "id": "L2-M-27",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Work, energy and conservation",
+   "question": "How much gravitational potential energy does a 5 kg mass gain when it is lifted 8 m? (g = 9.81 m/s²)",
+   "options": [
+    "392 J",
+    "40 J",
+    "78.5 J",
+    "3.9 kJ"
+   ],
+   "correct_index": 0,
+   "explanation": "Potential energy gain = m g h = 5 × 9.81 × 8 ≈ 392 J. 40 J forgets g, and 78.5 J forgets the mass."
+  },
+  {
+   "id": "L2-M-28",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Work, energy and conservation",
+   "question": "A ball is dropped from a height of 5 m. Ignoring air resistance, what is its speed just before it hits the ground? (g = 9.81 m/s²)",
+   "options": [
+    "9.9 m/s",
+    "49 m/s",
+    "4.95 m/s",
+    "98 m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "Energy conservation gives ½ m v² = m g h, so v = √(2 g h) = √(98.1) ≈ 9.9 m/s. The mass cancels. 49 m/s is g × h without the square root."
+  },
+  {
+   "id": "L2-M-29",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Work, energy and conservation",
+   "question": "A 100 N force pulls a sled along the ground through a rope at 60° above the horizontal. The sled moves 10 m. How much work does the force do?",
+   "options": [
+    "500 J",
+    "1000 J",
+    "866 J",
+    "1732 J"
+   ],
+   "correct_index": 0,
+   "explanation": "Work = F d cos θ = 100 × 10 × 0.5 = 500 J, because only the horizontal component of the pull acts along the motion. 866 J would come from using sin 60° on the wrong component."
+  },
+  {
+   "id": "L2-M-30",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Work, energy and conservation",
+   "question": "A motor takes in 1500 W of electrical power and delivers 1200 W of mechanical power. What is its efficiency?",
+   "options": [
+    "80 %",
+    "125 %",
+    "20 %",
+    "90 %"
+   ],
+   "correct_index": 0,
+   "explanation": "Efficiency = useful output / input = 1200 / 1500 = 0.8, or 80 %. 125 % is the inverted ratio, which can never be right for a machine, and 20 % is the fraction lost as heat."
+  },
+  {
+   "id": "L2-M-31",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Momentum and impulse",
+   "question": "A 2000 kg car moves at 15 m/s. What is its momentum?",
+   "options": [
+    "30000 kg·m/s",
+    "15000 kg·m/s",
+    "133 kg·m/s",
+    "300000 kg·m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "Momentum is mass × velocity: 2000 × 15 = 30 000 kg·m/s. 133 comes from dividing the mass by the speed."
+  },
+  {
+   "id": "L2-M-32",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Momentum and impulse",
+   "question": "A 0.5 kg ball is struck so that its speed changes from 0 to 20 m/s in a contact time of 0.01 s. What is the average force on the ball?",
+   "options": [
+    "1000 N",
+    "10 N",
+    "100 N",
+    "10000 N"
+   ],
+   "correct_index": 0,
+   "explanation": "Impulse = change in momentum: F Δt = m Δv = 0.5 × 20 = 10 N·s. So F = 10 / 0.01 = 1000 N. 10 N is the impulse itself, which has not yet been divided by the contact time."
+  },
+  {
+   "id": "L2-M-33",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Momentum and impulse",
+   "question": "A 3 kg cart moving at 4 m/s hits a stationary 1 kg cart and they stick together. What is their common speed afterwards?",
+   "options": [
+    "3 m/s",
+    "4 m/s",
+    "1 m/s",
+    "2 m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "Momentum is conserved: 3 × 4 = (3 + 1) v, so v = 12 / 4 = 3 m/s. The speed is lower than 4 m/s because the same momentum now has to move more mass."
+  },
+  {
+   "id": "L2-M-34",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Momentum and impulse",
+   "question": "In a perfectly inelastic collision, where the two bodies stick together, what is conserved?",
+   "options": [
+    "Momentum, but not kinetic energy",
+    "Kinetic energy is conserved, but momentum is not conserved",
+    "Both momentum and kinetic energy are conserved",
+    "Neither momentum nor kinetic energy is conserved"
+   ],
+   "correct_index": 0,
+   "explanation": "Momentum is conserved in every collision with no external force. In a perfectly inelastic collision the maximum amount of kinetic energy is converted into heat, sound and deformation, so kinetic energy is not conserved."
+  },
+  {
+   "id": "L2-M-35",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Momentum and impulse",
+   "question": "A rocket expels 50 kg of exhaust gas every second at a speed of 2000 m/s relative to the rocket. What thrust does this produce?",
+   "options": [
+    "100 kN",
+    "25 kN",
+    "1 MN",
+    "10 kN"
+   ],
+   "correct_index": 0,
+   "explanation": "Thrust = mass flow rate × exhaust speed = 50 × 2000 = 100 000 N = 100 kN. This is the rate of change of momentum of the exhaust."
+  },
+  {
+   "id": "L2-M-36",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Fluid flow: continuity and Bernoulli",
+   "question": "Water flows at 2 m/s in a 100 mm diameter pipe that narrows to 50 mm diameter. What is the speed in the narrow section?",
+   "options": [
+    "8 m/s",
+    "4 m/s",
+    "1 m/s",
+    "16 m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "Continuity: A1 v1 = A2 v2. Halving the diameter cuts the area to a quarter, so the speed rises four times: 2 × 4 = 8 m/s. 4 m/s forgets that area depends on the square of the diameter."
+  },
+  {
+   "id": "L2-M-37",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Fluid flow: continuity and Bernoulli",
+   "question": "Water flows at 3 m/s through a pipe with an inside diameter of 0.1 m. What is the volume flow rate?",
+   "options": [
+    "23.6 L/s",
+    "94.2 L/s",
+    "30.0 L/s",
+    "47.1 L/s"
+   ],
+   "correct_index": 0,
+   "explanation": "Q = A v, with A = π d² / 4 = π × 0.05² = 7.85 × 10⁻³ m². Q = 7.85 × 10⁻³ × 3 = 0.0236 m³/s = 23.6 L/s. 94.2 L/s comes from using the diameter as the radius."
+  },
+  {
+   "id": "L2-M-38",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Fluid flow: continuity and Bernoulli",
+   "question": "Water in a horizontal pipe speeds up from 2 m/s to 8 m/s as the pipe narrows. By how much does the static pressure fall? (water density 1000 kg/m³)",
+   "options": [
+    "30 kPa",
+    "32 kPa",
+    "60 kPa",
+    "3 kPa"
+   ],
+   "correct_index": 0,
+   "explanation": "Bernoulli for horizontal flow: Δp = ½ ρ (v2² − v1²) = 0.5 × 1000 × (64 − 4) = 30 000 Pa = 30 kPa. 32 kPa forgets to subtract the starting speed term."
+  },
+  {
+   "id": "L2-M-39",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Fluid flow: continuity and Bernoulli",
+   "question": "Water leaves a small hole at the bottom of an open tank, 3.2 m below the free surface. Neglecting losses, what is the exit speed? (g = 9.81 m/s²)",
+   "options": [
+    "7.9 m/s",
+    "3.96 m/s",
+    "62.8 m/s",
+    "31.4 m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "Torricelli's law: v = √(2 g h) = √(2 × 9.81 × 3.2) ≈ 7.9 m/s. 62.8 and 31.4 are the values of 2 g h and g h before taking the square root."
+  },
+  {
+   "id": "L2-M-40",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Fluid flow: continuity and Bernoulli",
+   "question": "Water (density 1000 kg/m³, viscosity 0.001 Pa·s) flows at 0.1 m/s in a 50 mm diameter pipe. What is the Reynolds number, Re = ρ v D / μ?",
+   "options": [
+    "5000",
+    "50",
+    "500000",
+    "0.05"
+   ],
+   "correct_index": 0,
+   "explanation": "Re = 1000 × 0.1 × 0.05 / 0.001 = 5000. Pipe flow above roughly 4000 is turbulent, so this flow is turbulent even though the speed is low."
+  },
+  {
+   "id": "L2-M-41",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Thermodynamics: first law and ideal gas",
+   "question": "What is the pressure of 2 mol of an ideal gas at 300 K in a 0.05 m³ container? (R = 8.314 J/(mol·K))",
+   "options": [
+    "99.8 kPa",
+    "49.9 kPa",
+    "199.6 kPa",
+    "8.3 kPa"
+   ],
+   "correct_index": 0,
+   "explanation": "P = n R T / V = 2 × 8.314 × 300 / 0.05 ≈ 99 770 Pa ≈ 99.8 kPa. Forgetting the number of moles halves the answer."
+  },
+  {
+   "id": "L2-M-42",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Thermodynamics: first law and ideal gas",
+   "question": "A gas absorbs 500 J of heat and does 200 J of work on its surroundings. What is the change in its internal energy?",
+   "options": [
+    "300 J",
+    "700 J",
+    "100 J",
+    "200 J"
+   ],
+   "correct_index": 0,
+   "explanation": "First law: ΔU = Q − W = 500 − 200 = 300 J, using the convention that W is work done by the gas. 700 J adds the work instead of subtracting it."
+  },
+  {
+   "id": "L2-M-43",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Thermodynamics: first law and ideal gas",
+   "question": "An ideal gas expands in an isothermal process. What is true about its internal energy and the heat flow?",
+   "options": [
+    "Internal energy is unchanged, so the heat absorbed equals the work done by the gas",
+    "Internal energy rises, and no heat flows",
+    "Internal energy falls, and no heat flows",
+    "The gas does no work because the temperature is constant"
+   ],
+   "correct_index": 0,
+   "explanation": "Internal energy of an ideal gas depends only on temperature, so it is unchanged when T is constant. The first law then gives Q = W: heat must flow in to pay for the work done as the gas expands."
+  },
+  {
+   "id": "L2-M-44",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Thermodynamics: first law and ideal gas",
+   "question": "A heat engine works between a hot reservoir at 600 K and a cold reservoir at 300 K. What is its maximum (Carnot) efficiency?",
+   "options": [
+    "50 %",
+    "100 %",
+    "25 %",
+    "200 %"
+   ],
+   "correct_index": 0,
+   "explanation": "Carnot efficiency = 1 − Tc / Th = 1 − 300 / 600 = 0.5, or 50 %. Temperatures must be absolute (kelvin). No heat engine can reach 100 %."
+  },
+  {
+   "id": "L2-M-45",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Thermodynamics: first law and ideal gas",
+   "question": "How much heat is needed to warm 2 kg of water by 30 K? (specific heat of water 4186 J/(kg·K))",
+   "options": [
+    "251 kJ",
+    "502 kJ",
+    "126 kJ",
+    "8.4 kJ"
+   ],
+   "correct_index": 0,
+   "explanation": "Q = m c ΔT = 2 × 4186 × 30 ≈ 251 160 J ≈ 251 kJ. 8.4 kJ comes from leaving out the temperature rise."
+  },
+  {
+   "id": "L2-M-46",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Heat transfer",
+   "question": "A wall of area 10 m² and thickness 0.2 m has a thermal conductivity of 0.8 W/(m·K). The temperature difference across it is 20 K. How much heat flows through by conduction?",
+   "options": [
+    "800 W",
+    "32 W",
+    "160 W",
+    "8000 W"
+   ],
+   "correct_index": 0,
+   "explanation": "Fourier's law: Q = k A ΔT / L = 0.8 × 10 × 20 / 0.2 = 800 W. Multiplying by the thickness instead of dividing gives 32 W, and leaving out the division gives 160 W."
+  },
+  {
+   "id": "L2-M-47",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Heat transfer",
+   "question": "A 2 m² surface at 40 K above the surrounding air has a convection coefficient of 25 W/(m²·K). How much heat does it lose by convection?",
+   "options": [
+    "2000 W",
+    "1000 W",
+    "50 W",
+    "200 W"
+   ],
+   "correct_index": 0,
+   "explanation": "Newton's law of cooling: Q = h A ΔT = 25 × 2 × 40 = 2000 W."
+  },
+  {
+   "id": "L2-M-48",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Heat transfer",
+   "question": "A black surface (emissivity 1) of 1 m² is at 500 K. How much heat does it radiate? (σ = 5.67 × 10⁻⁸ W/(m²·K⁴))",
+   "options": [
+    "3544 W",
+    "150 W",
+    "7088 W",
+    "709 W"
+   ],
+   "correct_index": 0,
+   "explanation": "Stefan-Boltzmann: Q = ε σ A T⁴ = 5.67 × 10⁻⁸ × 500⁴ ≈ 3544 W. Radiation needs absolute temperature: using 227 °C directly gives only about 150 W."
+  },
+  {
+   "id": "L2-M-49",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Heat transfer",
+   "question": "A wall has two layers in series with thermal resistances of 0.5 and 1.5 m²·K/W. The temperature difference across the whole wall is 20 K. What is the heat flow per square metre?",
+   "options": [
+    "10 W/m²",
+    "40 W/m²",
+    "13.3 W/m²",
+    "2 W/m²"
+   ],
+   "correct_index": 0,
+   "explanation": "Resistances in series add: 0.5 + 1.5 = 2 m²·K/W, so q = ΔT / R = 20 / 2 = 10 W/m². Using only one layer's resistance (40 or 13.3) ignores the other layer."
+  },
+  {
+   "id": "L2-M-50",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Heat transfer",
+   "question": "Why does a metal handle feel colder to the touch than a wooden one at the same room temperature?",
+   "options": [
+    "Metal conducts heat away from the hand much faster",
+    "Metal is actually at a lower temperature",
+    "Wood produces its own heat",
+    "Metal has a lower specific heat than any other material"
+   ],
+   "correct_index": 0,
+   "explanation": "Both objects are at the same temperature. Metal has a high thermal conductivity, so it draws heat out of your skin quickly and feels cold. Wood is a poor conductor, so the skin surface stays warm."
+  },
+  {
+   "id": "L2-M-51",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Gears, belts and power transmission",
+   "question": "A 20-tooth drive gear meshes with a 60-tooth driven gear. The drive gear turns at 900 rpm. What is the speed of the driven gear?",
+   "options": [
+    "300 rpm",
+    "2700 rpm",
+    "900 rpm",
+    "45 rpm"
+   ],
+   "correct_index": 0,
+   "explanation": "Speeds are inversely proportional to tooth counts: 900 × 20 / 60 = 300 rpm. The larger gear turns more slowly."
+  },
+  {
+   "id": "L2-M-52",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Gears, belts and power transmission",
+   "question": "In the same gear pair (20 teeth driving 60 teeth), the input torque is 10 N·m. Ignoring losses, what is the output torque?",
+   "options": [
+    "30 N·m",
+    "3.3 N·m",
+    "10 N·m",
+    "600 N·m"
+   ],
+   "correct_index": 0,
+   "explanation": "A speed reduction multiplies torque by the same ratio: 10 × 60 / 20 = 30 N·m. Power (torque × speed) stays the same, so torque rises as speed falls."
+  },
+  {
+   "id": "L2-M-53",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Gears, belts and power transmission",
+   "question": "A belt drive has a 100 mm driving pulley turning at 1500 rpm and a 250 mm driven pulley. What is the driven pulley speed, ignoring slip?",
+   "options": [
+    "600 rpm",
+    "3750 rpm",
+    "1500 rpm",
+    "240 rpm"
+   ],
+   "correct_index": 0,
+   "explanation": "The belt moves at the same surface speed on both pulleys, so speed is inversely proportional to diameter: 1500 × 100 / 250 = 600 rpm."
+  },
+  {
+   "id": "L2-M-54",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Gears, belts and power transmission",
+   "question": "A shaft transmits 50 N·m of torque at 3000 rpm. What power is transmitted?",
+   "options": [
+    "15.7 kW",
+    "150 kW",
+    "2.5 kW",
+    "942 kW"
+   ],
+   "correct_index": 0,
+   "explanation": "Convert speed first: 3000 rpm = 3000 × 2π / 60 ≈ 314 rad/s. Power = T ω = 50 × 314 ≈ 15 700 W = 15.7 kW. Using rpm directly, without converting to rad/s, gives a wrong answer by a large factor."
+  },
+  {
+   "id": "L2-M-55",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Gears, belts and power transmission",
+   "question": "A gear train has two stages, each with 95 % efficiency. What is the overall efficiency?",
+   "options": [
+    "90.3 %",
+    "95.0 %",
+    "97.5 %",
+    "85.0 %"
+   ],
+   "correct_index": 0,
+   "explanation": "Efficiencies of stages in series multiply: 0.95 × 0.95 = 0.9025, about 90.3 %. Every extra stage loses a little more, so the total is always below that of a single stage."
+  },
+  {
+   "id": "L2-M-56",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Rotational motion",
+   "question": "What is the moment of inertia of a solid disc of mass 4 kg and radius 0.5 m about its central axis?",
+   "options": [
+    "0.5 kg·m²",
+    "1.0 kg·m²",
+    "2.0 kg·m²",
+    "0.25 kg·m²"
+   ],
+   "correct_index": 0,
+   "explanation": "For a solid disc I = ½ m r² = 0.5 × 4 × 0.25 = 0.5 kg·m². The value 1.0 is m r², which belongs to a thin ring with all its mass at the rim."
+  },
+  {
+   "id": "L2-M-57",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Rotational motion",
+   "question": "A net torque of 10 N·m acts on a flywheel with a moment of inertia of 2 kg·m². What is its angular acceleration?",
+   "options": [
+    "5 rad/s²",
+    "20 rad/s²",
+    "0.2 rad/s²",
+    "12 rad/s²"
+   ],
+   "correct_index": 0,
+   "explanation": "The rotational form of Newton's second law is T = I α, so α = T / I = 10 / 2 = 5 rad/s²."
+  },
+  {
+   "id": "L2-M-58",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Rotational motion",
+   "question": "A flywheel with a moment of inertia of 2 kg·m² spins at 10 rad/s. How much kinetic energy does it store?",
+   "options": [
+    "100 J",
+    "200 J",
+    "20 J",
+    "1000 J"
+   ],
+   "correct_index": 0,
+   "explanation": "Rotational kinetic energy = ½ I ω² = 0.5 × 2 × 100 = 100 J. The angular speed is squared, so 20 J (I × ω) is wrong."
+  },
+  {
+   "id": "L2-M-59",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Rotational motion",
+   "question": "A 1000 kg car takes a curve of radius 50 m at 20 m/s. What centripetal force must the tyres provide?",
+   "options": [
+    "8000 N",
+    "400 N",
+    "20000 N",
+    "160000 N"
+   ],
+   "correct_index": 0,
+   "explanation": "F = m v² / r = 1000 × 400 / 50 = 8000 N. The speed is squared, so doubling the speed would quadruple the required friction force."
+  },
+  {
+   "id": "L2-M-60",
+   "level": 2,
+   "topic": "Mechanical",
+   "subtopic": "Rotational motion",
+   "question": "A car takes a flat curve of radius 40 m. The tyre friction coefficient is 0.6. What is the maximum speed before it skids? (g = 9.81 m/s²)",
+   "options": [
+    "15.3 m/s",
+    "235 m/s",
+    "7.7 m/s",
+    "24 m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "At the limit, friction supplies the centripetal force: μ m g = m v² / r, so v = √(μ g r) = √(0.6 × 9.81 × 40) ≈ 15.3 m/s. The mass cancels. 235 is the value before the square root."
+  },
+  {
+   "id": "L2-E-01",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Kirchhoff's laws",
+   "question": "At a circuit node, currents of 5 A and 3 A flow in. One current of 2 A flows out through one wire, and an unknown current I flows out through another. What is I?",
+   "options": [
+    "6 A",
+    "10 A",
+    "4 A",
+    "0 A"
+   ],
+   "correct_index": 0,
+   "explanation": "Kirchhoff's current law: current in equals current out. 5 + 3 = 2 + I, so I = 6 A. 10 A forgets the 2 A that already leaves the node."
+  },
+  {
+   "id": "L2-E-02",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Kirchhoff's laws",
+   "question": "A 24 V source drives a series loop. One resistor drops 10 V. What voltage is dropped across the rest of the loop?",
+   "options": [
+    "14 V",
+    "34 V",
+    "240 V",
+    "10 V"
+   ],
+   "correct_index": 0,
+   "explanation": "Kirchhoff's voltage law: the voltage drops around a loop add up to the source voltage. 24 − 10 = 14 V remains for the other elements."
+  },
+  {
+   "id": "L2-E-03",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Kirchhoff's laws",
+   "question": "A 12 V source is connected to a 4 Ω and a 2 Ω resistor in series. What current flows?",
+   "options": [
+    "2 A",
+    "3 A",
+    "6 A",
+    "0.5 A"
+   ],
+   "correct_index": 0,
+   "explanation": "In series the resistances add: 4 + 2 = 6 Ω, so I = V / R = 12 / 6 = 2 A. 3 A and 6 A are what you would get with only one of the resistors in the circuit."
+  },
+  {
+   "id": "L2-E-04",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Kirchhoff's laws",
+   "question": "A 12 V source is connected across a 6 Ω resistor and a 3 Ω resistor in parallel. What total current does the source supply?",
+   "options": [
+    "6 A",
+    "1.33 A",
+    "3 A",
+    "18 A"
+   ],
+   "correct_index": 0,
+   "explanation": "Each branch sees the full 12 V: 12/6 = 2 A and 12/3 = 4 A. Branch currents add: 2 + 4 = 6 A. 1.33 A is what you would get if you wrongly treated the resistors as being in series."
+  },
+  {
+   "id": "L2-E-05",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Kirchhoff's laws",
+   "question": "What physical principle does Kirchhoff's current law express?",
+   "options": [
+    "Conservation of electric charge",
+    "Conservation of energy around a loop",
+    "Ohm's law for a resistor",
+    "The inverse square law of electric force"
+   ],
+   "correct_index": 0,
+   "explanation": "Charge cannot pile up at a node, so the current flowing in must equal the current flowing out. The voltage law around a loop is the one that expresses conservation of energy."
+  },
+  {
+   "id": "L2-E-06",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Resistor networks and dividers",
+   "question": "A 12 V source is connected across a 3 kΩ and a 1 kΩ resistor in series. What is the voltage across the 1 kΩ resistor?",
+   "options": [
+    "3 V",
+    "9 V",
+    "4 V",
+    "1 V"
+   ],
+   "correct_index": 0,
+   "explanation": "Voltage divider: V = 12 × 1 / (3 + 1) = 3 V. The larger resistor takes the larger share (9 V)."
+  },
+  {
+   "id": "L2-E-07",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Resistor networks and dividers",
+   "question": "What is the equivalent resistance of 6 Ω and 3 Ω connected in parallel?",
+   "options": [
+    "2 Ω",
+    "9 Ω",
+    "4.5 Ω",
+    "18 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "For two resistors in parallel, R = R1 R2 / (R1 + R2) = 18 / 9 = 2 Ω. The result is always smaller than the smallest resistor."
+  },
+  {
+   "id": "L2-E-08",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Resistor networks and dividers",
+   "question": "A total current of 12 A splits between a 2 Ω and a 4 Ω resistor in parallel. How much current flows through the 2 Ω resistor?",
+   "options": [
+    "8 A",
+    "4 A",
+    "6 A",
+    "2 A"
+   ],
+   "correct_index": 0,
+   "explanation": "Current divider: the smaller resistance takes the larger share. I = 12 × 4 / (2 + 4) = 8 A, and the other branch carries 4 A."
+  },
+  {
+   "id": "L2-E-09",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Resistor networks and dividers",
+   "question": "A 10 Ω resistor is in series with two 20 Ω resistors that are connected in parallel with each other. What is the total resistance?",
+   "options": [
+    "20 Ω",
+    "50 Ω",
+    "40 Ω",
+    "30 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "The parallel pair is 20 × 20 / 40 = 10 Ω. In series with the 10 Ω resistor, the total is 10 + 10 = 20 Ω."
+  },
+  {
+   "id": "L2-E-10",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Resistor networks and dividers",
+   "question": "A voltage divider made of two 1 kΩ resistors is supplied with 12 V (unloaded, it gives 6 V). A 1 kΩ load is connected across the lower resistor. What is the output voltage now?",
+   "options": [
+    "4 V",
+    "6 V",
+    "3 V",
+    "2 V"
+   ],
+   "correct_index": 0,
+   "explanation": "The load in parallel with the lower resistor gives 1 kΩ ∥ 1 kΩ = 500 Ω. The divider is then 12 × 500 / (1000 + 500) = 4 V. Connecting a load always pulls the output of a divider down."
+  },
+  {
+   "id": "L2-E-11",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Electrical power and energy",
+   "question": "A 100 Ω resistor is connected across 12 V. How much power does it dissipate?",
+   "options": [
+    "1.44 W",
+    "0.12 W",
+    "1200 W",
+    "8.33 W"
+   ],
+   "correct_index": 0,
+   "explanation": "P = V² / R = 144 / 100 = 1.44 W. 0.12 is the current in amperes, not a power."
+  },
+  {
+   "id": "L2-E-12",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Electrical power and energy",
+   "question": "A cable has a resistance of 0.05 Ω and carries 10 A. How much power is lost as heat in the cable?",
+   "options": [
+    "5 W",
+    "0.5 W",
+    "500 W",
+    "50 W"
+   ],
+   "correct_index": 0,
+   "explanation": "P = I² R = 100 × 0.05 = 5 W. The loss grows with the square of the current, which is why power lines use high voltage and low current."
+  },
+  {
+   "id": "L2-E-13",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Electrical power and energy",
+   "question": "A 12 V battery is rated 7 Ah. About how much energy can it store?",
+   "options": [
+    "84 Wh",
+    "0.58 Wh",
+    "19 Wh",
+    "5 Wh"
+   ],
+   "correct_index": 0,
+   "explanation": "Energy = voltage × charge capacity = 12 V × 7 Ah = 84 Wh. 0.58 comes from dividing the two figures."
+  },
+  {
+   "id": "L2-E-14",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Electrical power and energy",
+   "question": "A 2 kW heater runs for 5 hours. Electricity costs 0.30 per kWh. What does it cost?",
+   "options": [
+    "3.00",
+    "10.00",
+    "0.30",
+    "1.50"
+   ],
+   "correct_index": 0,
+   "explanation": "Energy = 2 kW × 5 h = 10 kWh. Cost = 10 × 0.30 = 3.00. The figure 10.00 is the energy in kWh, not the cost."
+  },
+  {
+   "id": "L2-E-15",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Electrical power and energy",
+   "question": "A source has an internal resistance of 4 Ω. What load resistance extracts the maximum power from it?",
+   "options": [
+    "4 Ω",
+    "0 Ω",
+    "2 Ω",
+    "Very large (open circuit)"
+   ],
+   "correct_index": 0,
+   "explanation": "The maximum power transfer theorem says the load should match the source resistance. At 0 Ω the current is high but nothing is dissipated in the load, and with a huge load the current is nearly zero, so the power is small in both extremes."
+  },
+  {
+   "id": "L2-E-16",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Capacitors and RC circuits",
+   "question": "How much charge does a 100 µF capacitor hold at 12 V?",
+   "options": [
+    "1.2 mC",
+    "8.3 mC",
+    "1200 mC",
+    "0.12 mC"
+   ],
+   "correct_index": 0,
+   "explanation": "Q = C V = 100 × 10⁻⁶ × 12 = 1.2 × 10⁻³ C = 1.2 mC."
+  },
+  {
+   "id": "L2-E-17",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Capacitors and RC circuits",
+   "question": "How much energy is stored in a 100 µF capacitor charged to 12 V?",
+   "options": [
+    "7.2 mJ",
+    "14.4 mJ",
+    "1.2 mJ",
+    "0.72 mJ"
+   ],
+   "correct_index": 0,
+   "explanation": "E = ½ C V² = 0.5 × 100 × 10⁻⁶ × 144 = 7.2 × 10⁻³ J = 7.2 mJ. Leaving out the ½ gives 14.4 mJ."
+  },
+  {
+   "id": "L2-E-18",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Capacitors and RC circuits",
+   "question": "Two 10 µF capacitors are connected in series. What is the equivalent capacitance?",
+   "options": [
+    "5 µF",
+    "20 µF",
+    "10 µF",
+    "2.5 µF"
+   ],
+   "correct_index": 0,
+   "explanation": "Capacitors in series combine like resistors in parallel: C = C1 C2 / (C1 + C2) = 100 / 20 = 5 µF. Capacitors in parallel would simply add (20 µF)."
+  },
+  {
+   "id": "L2-E-19",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Capacitors and RC circuits",
+   "question": "A 10 kΩ resistor charges a 100 µF capacitor. What is the RC time constant?",
+   "options": [
+    "1 s",
+    "1000 s",
+    "10 s",
+    "0.1 s"
+   ],
+   "correct_index": 0,
+   "explanation": "τ = R C = 10 000 × 100 × 10⁻⁶ = 1 s. This is the time for the capacitor to reach about 63 % of the supply voltage."
+  },
+  {
+   "id": "L2-E-20",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Capacitors and RC circuits",
+   "question": "A capacitor charges from 0 V through a resistor from a 12 V supply. About what voltage has it reached after one time constant?",
+   "options": [
+    "7.6 V",
+    "12 V",
+    "4.4 V",
+    "6 V"
+   ],
+   "correct_index": 0,
+   "explanation": "The charging curve is V = Vs (1 − e^(−t/τ)). At t = τ that is 12 × 0.632 ≈ 7.6 V. 4.4 V is the voltage left (12 × 0.368), which would be the value during discharge."
+  },
+  {
+   "id": "L2-E-21",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Inductors and RL circuits",
+   "question": "An inductor of 0.5 H carries 2 A. How much energy is stored in its magnetic field?",
+   "options": [
+    "1 J",
+    "2 J",
+    "0.5 J",
+    "4 J"
+   ],
+   "correct_index": 0,
+   "explanation": "E = ½ L I² = 0.5 × 0.5 × 4 = 1 J."
+  },
+  {
+   "id": "L2-E-22",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Inductors and RL circuits",
+   "question": "A 0.5 H inductor is in series with a 10 Ω resistor. What is the time constant of this circuit?",
+   "options": [
+    "50 ms",
+    "20 ms",
+    "500 ms",
+    "5 ms"
+   ],
+   "correct_index": 0,
+   "explanation": "For an RL circuit τ = L / R = 0.5 / 10 = 0.05 s = 50 ms. R / L would give 20, which is a rate, not a time."
+  },
+  {
+   "id": "L2-E-23",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Inductors and RL circuits",
+   "question": "The current through a 2 H inductor rises steadily by 3 A in 0.5 s. What voltage appears across it?",
+   "options": [
+    "12 V",
+    "3 V",
+    "0.75 V",
+    "1.5 V"
+   ],
+   "correct_index": 0,
+   "explanation": "V = L di/dt = 2 × (3 / 0.5) = 12 V. An inductor's voltage depends on how fast the current changes, not on the current itself."
+  },
+  {
+   "id": "L2-E-24",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Inductors and RL circuits",
+   "question": "A DC voltage is suddenly applied to an inductor in series with a resistor. What does the inductor behave like at the first instant and after a long time?",
+   "options": [
+    "At first like an open circuit, later like a plain wire (short circuit)",
+    "At first like a short circuit, later like an open circuit",
+    "Like an open circuit at both times, whatever the duration",
+    "Like a short circuit at both times, whatever the duration"
+   ],
+   "correct_index": 0,
+   "explanation": "An inductor opposes any sudden change of current, so at the instant of switching no current flows (open circuit). Once the current is steady, di/dt is zero, so there is no voltage across it and it acts like a wire."
+  },
+  {
+   "id": "L2-E-25",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Inductors and RL circuits",
+   "question": "Why is a diode often connected across the coil of a relay?",
+   "options": [
+    "To absorb the voltage spike produced when the coil current is switched off",
+    "To increase the coil's inductance so the relay holds longer",
+    "To convert the coil current into AC for the contacts",
+    "To make the relay switch faster by raising the supply voltage"
+   ],
+   "correct_index": 0,
+   "explanation": "Cutting the current in a coil makes its magnetic field collapse and induces a large voltage (V = L di/dt) that could damage the switch or the electronics. The diode gives that current a safe path to decay."
+  },
+  {
+   "id": "L2-E-26",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "AC fundamentals",
+   "question": "A mains sine wave has a peak voltage of 325 V. What is its RMS voltage?",
+   "options": [
+    "230 V",
+    "325 V",
+    "460 V",
+    "207 V"
+   ],
+   "correct_index": 0,
+   "explanation": "V_rms = V_peak / √2 = 325 / 1.414 ≈ 230 V. The RMS value is the DC voltage that would heat a resistor equally. 207 V is the average of the rectified wave (peak × 0.637), which is a different quantity."
+  },
+  {
+   "id": "L2-E-27",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "AC fundamentals",
+   "question": "An AC waveform repeats every 20 ms. What is its frequency?",
+   "options": [
+    "50 Hz",
+    "20 Hz",
+    "0.02 Hz",
+    "200 Hz"
+   ],
+   "correct_index": 0,
+   "explanation": "Frequency is the inverse of the period: f = 1 / T = 1 / 0.02 s = 50 Hz."
+  },
+  {
+   "id": "L2-E-28",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "AC fundamentals",
+   "question": "What is the angular frequency ω of a 50 Hz supply?",
+   "options": [
+    "314 rad/s",
+    "50 rad/s",
+    "157 rad/s",
+    "7.96 rad/s"
+   ],
+   "correct_index": 0,
+   "explanation": "ω = 2π f = 2π × 50 ≈ 314 rad/s. 7.96 is f / 2π, the inverse operation."
+  },
+  {
+   "id": "L2-E-29",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "AC fundamentals",
+   "question": "A 100 Ω resistive heater is connected to a 230 V RMS AC supply. What power does it dissipate?",
+   "options": [
+    "529 W",
+    "2.3 W",
+    "1056 W",
+    "23000 W"
+   ],
+   "correct_index": 0,
+   "explanation": "With RMS values, the AC power in a resistor is P = V² / R = 230² / 100 = 529 W. 1056 W results from wrongly using the peak voltage (325 V)."
+  },
+  {
+   "id": "L2-E-30",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "AC fundamentals",
+   "question": "In a purely inductive AC circuit, what is the phase relationship between current and voltage?",
+   "options": [
+    "The current lags the voltage by 90°",
+    "The current leads the voltage by 90°",
+    "They are in phase",
+    "They are 180° out of phase"
+   ],
+   "correct_index": 0,
+   "explanation": "An inductor opposes changes in current, so the current peaks a quarter cycle after the voltage: it lags by 90°. In a capacitor the opposite happens, and the current leads."
+  },
+  {
+   "id": "L2-E-31",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Reactance and impedance",
+   "question": "What is the inductive reactance of a 0.1 H coil at 50 Hz?",
+   "options": [
+    "31.4 Ω",
+    "0.5 Ω",
+    "5 Ω",
+    "314 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "X_L = 2π f L = 2π × 50 × 0.1 ≈ 31.4 Ω. Reactance rises with frequency, so the coil passes low frequencies more easily."
+  },
+  {
+   "id": "L2-E-32",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Reactance and impedance",
+   "question": "What is the capacitive reactance of a 100 µF capacitor at 50 Hz?",
+   "options": [
+    "31.8 Ω",
+    "0.031 Ω",
+    "3.18 Ω",
+    "318 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "X_C = 1 / (2π f C), which is 1 / (2π × 50 × 100 × 10⁻⁶) ≈ 31.8 Ω. Unlike an inductor, a capacitor's reactance falls as the frequency rises."
+  },
+  {
+   "id": "L2-E-33",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Reactance and impedance",
+   "question": "A series circuit has a resistance of 30 Ω and an inductive reactance of 40 Ω. What is the magnitude of its impedance?",
+   "options": [
+    "50 Ω",
+    "70 Ω",
+    "10 Ω",
+    "35 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "Resistance and reactance are 90° apart, so they add as vectors: Z = √(30² + 40²) = 50 Ω. Simply adding them (70 Ω) is wrong."
+  },
+  {
+   "id": "L2-E-34",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Reactance and impedance",
+   "question": "The 50 Ω series RL circuit is connected to 230 V AC. What current flows?",
+   "options": [
+    "4.6 A",
+    "11.5 A",
+    "0.22 A",
+    "7.7 A"
+   ],
+   "correct_index": 0,
+   "explanation": "Ohm's law with impedance: I = V / Z = 230 / 50 = 4.6 A. 7.7 A would come from dividing by only the 30 Ω resistance."
+  },
+  {
+   "id": "L2-E-35",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Reactance and impedance",
+   "question": "A circuit has an inductance of 10 mH and a capacitance of 10 µF. At what frequency does it resonate? (f = 1 / (2π√(LC)))",
+   "options": [
+    "503 Hz",
+    "80 Hz",
+    "3162 Hz",
+    "5033 Hz"
+   ],
+   "correct_index": 0,
+   "explanation": "√(LC) = √(10⁻² × 10⁻⁵) = √(10⁻⁷) ≈ 3.16 × 10⁻⁴ s, so f = 1 / (2π × 3.16 × 10⁻⁴) ≈ 503 Hz. 3162 is the angular frequency in rad/s, which is not in hertz."
+  },
+  {
+   "id": "L2-E-36",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "AC power and power factor",
+   "question": "A single-phase load draws 10 A at 230 V with a power factor of 0.8. What is the real power?",
+   "options": [
+    "1840 W",
+    "2300 W",
+    "2875 W",
+    "1380 W"
+   ],
+   "correct_index": 0,
+   "explanation": "Real power P = V I cos φ = 230 × 10 × 0.8 = 1840 W. The apparent power (2300 VA) is what the supply must deliver, but part of it is reactive."
+  },
+  {
+   "id": "L2-E-37",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "AC power and power factor",
+   "question": "A load draws 6 kW of real power and 10 kVA of apparent power. What is its power factor?",
+   "options": [
+    "0.6",
+    "1.67",
+    "0.8",
+    "0.4"
+   ],
+   "correct_index": 0,
+   "explanation": "Power factor = real power / apparent power = 6 / 10 = 0.6. It can never exceed 1, so 1.67 is the inverted ratio."
+  },
+  {
+   "id": "L2-E-38",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "AC power and power factor",
+   "question": "For the same load (6 kW, 10 kVA), what is the reactive power?",
+   "options": [
+    "8 kvar",
+    "4 kvar",
+    "16 kvar",
+    "64 kvar"
+   ],
+   "correct_index": 0,
+   "explanation": "The three powers form a right triangle: S² = P² + Q². Q = √(100 − 36) = 8 kvar. Subtracting directly (10 − 6 = 4) ignores the right angle."
+  },
+  {
+   "id": "L2-E-39",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "AC power and power factor",
+   "question": "Why is a low power factor undesirable for the supplier and the installation?",
+   "options": [
+    "The same real power needs more current, causing more cable loss and larger equipment",
+    "It makes the supply voltage rise well above its normal value",
+    "It makes the real power drop to zero for every load",
+    "It only affects the brightness and colour of lamps"
+   ],
+   "correct_index": 0,
+   "explanation": "At a low power factor the current has a large reactive part that does no useful work but still flows through cables and transformers. The losses I²R and the required ratings go up for the same useful power."
+  },
+  {
+   "id": "L2-E-40",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "AC power and power factor",
+   "question": "A single-phase load takes 4600 W at 230 V with a power factor of 0.5. What current does it draw?",
+   "options": [
+    "40 A",
+    "10 A",
+    "20 A",
+    "80 A"
+   ],
+   "correct_index": 0,
+   "explanation": "I = P / (V cos φ) = 4600 / (230 × 0.5) = 40 A. With a power factor of 1 the same power would need only 20 A."
+  },
+  {
+   "id": "L2-E-41",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Transformers",
+   "question": "A transformer has 1150 turns on the 230 V primary. How many secondary turns give 12 V?",
+   "options": [
+    "60",
+    "230",
+    "6000",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "The voltage ratio equals the turns ratio: Ns = Np × Vs / Vp = 1150 × 12 / 230 = 60 turns."
+  },
+  {
+   "id": "L2-E-42",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Transformers",
+   "question": "An ideal transformer feeds a 60 W load from its 12 V secondary. The primary is on 230 V. What primary current flows?",
+   "options": [
+    "0.26 A",
+    "5 A",
+    "0.052 A",
+    "13.8 A"
+   ],
+   "correct_index": 0,
+   "explanation": "In an ideal transformer, input power equals output power: 60 W. So I = 60 / 230 ≈ 0.26 A. 5 A is the secondary current, which is much larger because the voltage is lower."
+  },
+  {
+   "id": "L2-E-43",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Transformers",
+   "question": "A transformer has 100 primary turns and 500 secondary turns. The primary is connected to 24 V AC. What is the secondary voltage?",
+   "options": [
+    "120 V",
+    "4.8 V",
+    "24 V",
+    "12 V"
+   ],
+   "correct_index": 0,
+   "explanation": "Vs = Vp × Ns / Np = 24 × 500 / 100 = 120 V. This is a step-up transformer, so the secondary current will be correspondingly lower."
+  },
+  {
+   "id": "L2-E-44",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Transformers",
+   "question": "What happens if a mains transformer's primary is connected to a steady DC supply of its rated voltage?",
+   "options": [
+    "There is no lasting voltage on the secondary, and the primary can overheat and burn out",
+    "The secondary gives exactly the same voltage as it does with AC",
+    "The secondary gives a smoother and cleaner DC output voltage",
+    "Nothing happens, because DC and AC heat the winding the same way"
+   ],
+   "correct_index": 0,
+   "explanation": "A transformer works only because the flux changes. With DC the flux is steady, so no voltage is induced in the secondary, and the primary winding has only its small resistance to limit the current, so it overheats."
+  },
+  {
+   "id": "L2-E-45",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Transformers",
+   "question": "A transformer takes 1000 W from the supply and delivers 950 W to its load. What is its efficiency?",
+   "options": [
+    "95 %",
+    "105 %",
+    "50 %",
+    "5 %"
+   ],
+   "correct_index": 0,
+   "explanation": "Efficiency = output / input = 950 / 1000 = 95 %. The other 50 W is lost as heat in the windings and the core."
+  },
+  {
+   "id": "L2-E-46",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Three-phase systems",
+   "question": "In a star-connected system the voltage across each phase is 230 V. What is the line-to-line voltage?",
+   "options": [
+    "398 V",
+    "230 V",
+    "690 V",
+    "133 V"
+   ],
+   "correct_index": 0,
+   "explanation": "In a star connection V_line = √3 × V_phase = 1.732 × 230 ≈ 398 V (the familiar 400 V supply). 690 V would be 3 × 230, which uses the wrong factor."
+  },
+  {
+   "id": "L2-E-47",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Three-phase systems",
+   "question": "A balanced three-phase load takes 10 A line current at 400 V line voltage with a power factor of 0.9. What is its total real power?",
+   "options": [
+    "6.24 kW",
+    "3.60 kW",
+    "10.8 kW",
+    "4.0 kW"
+   ],
+   "correct_index": 0,
+   "explanation": "P = √3 × V_line × I_line × cos φ = 1.732 × 400 × 10 × 0.9 ≈ 6235 W = 6.24 kW. 10.8 kW uses 3 instead of √3."
+  },
+  {
+   "id": "L2-E-48",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Three-phase systems",
+   "question": "What is the current in the neutral wire of a perfectly balanced three-phase star system?",
+   "options": [
+    "Zero",
+    "Three times the phase current",
+    "Equal to one phase current",
+    "Equal to the line voltage divided by 3"
+   ],
+   "correct_index": 0,
+   "explanation": "The three phase currents are equal in size and 120° apart, so their vector sum is zero. The neutral only carries the imbalance between phases."
+  },
+  {
+   "id": "L2-E-49",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Three-phase systems",
+   "question": "How can you reverse the direction of rotation of a three-phase induction motor?",
+   "options": [
+    "Swap any two of the three supply connections",
+    "Swap the neutral and the earth connections",
+    "Reduce the supply voltage to half its rated value",
+    "Connect it to a single phase of the supply only"
+   ],
+   "correct_index": 0,
+   "explanation": "Swapping two phases reverses the phase sequence, so the rotating magnetic field turns the other way and the rotor follows."
+  },
+  {
+   "id": "L2-E-50",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Three-phase systems",
+   "question": "In a delta-connected load, each phase carries 10 A. What is the line current?",
+   "options": [
+    "17.3 A",
+    "10 A",
+    "30 A",
+    "5.8 A"
+   ],
+   "correct_index": 0,
+   "explanation": "In a delta connection I_line = √3 × I_phase = 1.732 × 10 ≈ 17.3 A. In a star connection, by contrast, the line and phase currents are equal."
+  },
+  {
+   "id": "L2-E-51",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Semiconductors: diodes, transistors, op-amps",
+   "question": "An LED needs 20 mA and drops about 2 V. It is run from a 12 V supply with a series resistor. What resistor value is needed?",
+   "options": [
+    "500 Ω",
+    "600 Ω",
+    "50 Ω",
+    "100 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "The resistor must drop the remaining 12 − 2 = 10 V at 20 mA: R = 10 / 0.02 = 500 Ω. 600 Ω comes from forgetting that the LED itself drops 2 V."
+  },
+  {
+   "id": "L2-E-52",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Semiconductors: diodes, transistors, op-amps",
+   "question": "A half-wave rectifier is fed from a sine wave of 12 V RMS through a silicon diode (0.7 V drop). What peak voltage appears at the output?",
+   "options": [
+    "16.3 V",
+    "12 V",
+    "11.3 V",
+    "17.0 V"
+   ],
+   "correct_index": 0,
+   "explanation": "The peak of the supply is 12 × √2 ≈ 17 V. The diode drops about 0.7 V, so the output peak is about 16.3 V."
+  },
+  {
+   "id": "L2-E-53",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Semiconductors: diodes, transistors, op-amps",
+   "question": "A transistor with a current gain β of 100 has a base current of 0.1 mA. What is the collector current in the active region?",
+   "options": [
+    "10 mA",
+    "1 mA",
+    "100 mA",
+    "0.1 mA"
+   ],
+   "correct_index": 0,
+   "explanation": "Ic = β × Ib = 100 × 0.1 mA = 10 mA. A small base current controls a current 100 times larger, which is why the transistor amplifies."
+  },
+  {
+   "id": "L2-E-54",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Semiconductors: diodes, transistors, op-amps",
+   "question": "An ideal inverting op-amp has Rin = 10 kΩ and Rf = 100 kΩ. The input is +0.5 V. What is the output voltage?",
+   "options": [
+    "-5 V",
+    "5 V",
+    "-0.05 V",
+    "-50 V"
+   ],
+   "correct_index": 0,
+   "explanation": "The gain of an inverting amplifier is −Rf / Rin = −10, so the output is −10 × 0.5 = −5 V. The minus sign matters: the output is inverted."
+  },
+  {
+   "id": "L2-E-55",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Semiconductors: diodes, transistors, op-amps",
+   "question": "Which type of diode has the lowest forward voltage drop, typically about 0.3 V?",
+   "options": [
+    "Schottky diode",
+    "Silicon rectifier diode",
+    "Zener diode",
+    "Red LED"
+   ],
+   "correct_index": 0,
+   "explanation": "A Schottky diode uses a metal-semiconductor junction, giving a drop of about 0.2-0.4 V and fast switching. A normal silicon diode drops about 0.7 V."
+  },
+  {
+   "id": "L2-E-56",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Motors and generators",
+   "question": "A DC motor on a 24 V supply has an armature resistance of 0.5 Ω and draws 10 A. What is its back EMF?",
+   "options": [
+    "19 V",
+    "24 V",
+    "29 V",
+    "5 V"
+   ],
+   "correct_index": 0,
+   "explanation": "The supply voltage equals the back EMF plus the drop across the armature: 24 = E + 10 × 0.5, so E = 19 V. 5 V is only the resistive drop."
+  },
+  {
+   "id": "L2-E-57",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Motors and generators",
+   "question": "What is the synchronous speed of a 4-pole motor on a 50 Hz supply?",
+   "options": [
+    "1500 rpm",
+    "3000 rpm",
+    "750 rpm",
+    "1000 rpm"
+   ],
+   "correct_index": 0,
+   "explanation": "N = 120 f / p = 120 × 50 / 4 = 1500 rpm. A 2-pole machine would run at 3000 rpm."
+  },
+  {
+   "id": "L2-E-58",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Motors and generators",
+   "question": "An induction motor on a 50 Hz supply has a synchronous speed of 1500 rpm and runs at 1440 rpm. What is its slip?",
+   "options": [
+    "4 %",
+    "60 %",
+    "96 %",
+    "0.4 %"
+   ],
+   "correct_index": 0,
+   "explanation": "Slip = (Ns − N) / Ns = (1500 − 1440) / 1500 = 0.04, or 4 %. The rotor must run slightly slower than the field to have torque."
+  },
+  {
+   "id": "L2-E-59",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Motors and generators",
+   "question": "A 0.4 m conductor moves at 10 m/s at right angles to a magnetic field of 0.5 T. What EMF is induced across its ends?",
+   "options": [
+    "2 V",
+    "20 V",
+    "0.2 V",
+    "5 V"
+   ],
+   "correct_index": 0,
+   "explanation": "EMF = B l v = 0.5 × 0.4 × 10 = 2 V. This is the principle behind generators."
+  },
+  {
+   "id": "L2-E-60",
+   "level": 2,
+   "topic": "Electrical",
+   "subtopic": "Motors and generators",
+   "question": "A motor takes 2 kW of electrical power and is 85 % efficient. What mechanical power does it deliver?",
+   "options": [
+    "1.7 kW",
+    "2.35 kW",
+    "0.3 kW",
+    "1.15 kW"
+   ],
+   "correct_index": 0,
+   "explanation": "Output = efficiency × input = 0.85 × 2 kW = 1.7 kW. The remaining 0.3 kW is lost as heat. A motor cannot deliver more power than it takes in."
+  }
+ ]
+}

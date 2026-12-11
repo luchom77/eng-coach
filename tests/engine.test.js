@@ -85,38 +85,39 @@ test('a month of daily questions never repeats and alternates topic by week', ()
 
 test('when the bank lacks the wanted level it falls back, with a notice', () => {
   const st = E.newState(START); st.perDay = 1;
-  const { day, notice } = E.assignToday(st, BANK, '2026-12-23', seeded(3)); // month 2 wants level 2
-  assert.equal(day.level, 1);
-  assert.equal(day.wantedLevel, 2);
-  assert.match(notice, /level 2/);
+  const { day, notice } = E.assignToday(st, BANK, '2027-01-23', seeded(3)); // month 3 wants level 3
+  assert.equal(day.level, 2);
+  assert.equal(day.wantedLevel, 3);
+  assert.match(notice, /level 3/);
 });
 
 test('uses a higher-level question as soon as one is imported', () => {
-  const extra = [{ id: 'X-1', level: 2, topic: 'Mechanical', subtopic: 'Torque and moments', question: 'Q?',
-    options: ['a', 'b', 'c', 'd'], correct_index: 0, explanation: 'because' }];
+  const extra = ['Mechanical', 'Electrical'].map((topic, i) => ({ id: 'X-' + i, level: 3, topic, subtopic: 'Test subtopic', question: 'Q?',
+    options: ['a', 'b', 'c', 'd'], correct_index: 0, explanation: 'because' }));
   const bank = E.mergeBanks(BANK, extra);
   const st = E.newState(START); st.perDay = 1;
-  const { day, notice } = E.assignToday(st, bank, '2026-12-22', seeded(3)); // Tuesday, mech week? check topic
-  const wantTopic = E.topicFor('2026-12-22', START);
-  if (wantTopic === 'Mechanical') { assert.equal(day.qid, 'X-1'); assert.equal(notice, null); }
-  else assert.equal(day.level, 1);
+  const { day, notice } = E.assignToday(st, bank, '2027-01-23', seeded(3)); // month 3 wants level 3
+  assert.ok(day.qid.startsWith('X-'));
+  assert.equal(day.level, 3);
+  assert.equal(notice, null);
 });
 
 test('repeats the least recently seen question once everything has been used', () => {
   const st = E.newState(START); st.perDay = 1;
   const rng = seeded(11);
-  const mech = BANK.filter(q => q.topic === 'Mechanical' && q.level === 1).length;
+  const L1 = BANK.filter(q => q.level === 1);
+  const mech = L1.filter(q => q.topic === 'Mechanical').length;
   let date = START, usedMech = 0, last;
   // walk day by day until every level-1 Mechanical question has been shown once
   for (let i = 0; i < 400 && usedMech < mech; i++) {
     date = addDays(START, i);
     if (E.topicFor(date, START) !== 'Mechanical') continue;
-    last = E.assignToday(st, BANK, date, rng); usedMech += 1;
+    last = E.assignToday(st, L1, date, rng); usedMech += 1;
   }
   assert.equal(usedMech, mech);
   let next = addDays(date, 1);
   while (E.topicFor(next, START) !== 'Mechanical') next = addDays(next, 1);
-  const again = E.assignToday(st, BANK, next, rng);
+  const again = E.assignToday(st, L1, next, rng);
   assert.match(again.notice, /repeat/);
   const first = Object.values(st.days).filter(d => d.topic === 'Mechanical').sort((a, b) => (a.date < b.date ? -1 : 1))[0];
   assert.equal(again.day.qid, first.qid); // the one seen longest ago
@@ -290,4 +291,26 @@ test('dayScore and report labels use slots', () => {
   E.answerDay(st, START + '#2', wrong, START + 'T09:00:00');
   assert.deepEqual(E.dayScore(st, START), { total: 3, answered: 1, right: 0 });
   assert.match(E.reportText(st, 2026, 11, START), new RegExp(START + ' Q2'));
+});
+
+test('month 2 uses the bundled level-2 questions, with no fallback notice', () => {
+  const st = E.newState(START);
+  for (const date of ['2026-12-22', '2026-12-23', '2026-12-24']) {
+    const r = E.assignToday(st, BANK, date, seeded(7));
+    r.days.forEach((d) => { assert.equal(d.level, 2); assert.equal(d.notice, null); });
+  }
+});
+
+test('a full month of level 2 at 3 a day never repeats a question', () => {
+  const st = E.newState('2026-12-01');
+  const seen = new Set();
+  for (let i = 0; i < 31; i++) {
+    const date = addDays('2027-01-01', i);
+    E.assignToday(st, BANK, date, Math.random).days.forEach((d) => {
+      assert.equal(d.level, 2);
+      assert.ok(!seen.has(d.qid), 'repeat ' + d.qid);
+      seen.add(d.qid);
+    });
+  }
+  assert.equal(seen.size, 93);
 });

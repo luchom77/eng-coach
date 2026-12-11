@@ -227,3 +227,5 @@ q(1, E, S, "Which component allows current to flow in essentially only one direc
 
 # More question files register themselves by calling q() when imported.
 import bank_fundamentals_2  # noqa: E402,F401
+import bank_core_m  # noqa: E402,F401
+import bank_core_e  # noqa: E402,F401

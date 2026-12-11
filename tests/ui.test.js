@@ -125,7 +125,7 @@ test('settings: bank counts, reminder, backup controls are present', () => {
   const w = boot();
   tab(w, 'settings');
   const text = $(w, 'main').textContent;
-  assert.match(text, /Question bank \(132 questions\)/);
+  assert.match(text, /Question bank \(252 questions\)/);
   assert.match(text, /Daily reminder/);
   assert.match(text, /Export backup/);
   assert.match(text, /Program start date/);
@@ -141,7 +141,7 @@ test('importing a question file adds valid questions and rejects bad ones', asyn
   fileInput(w, $(w, 'input[aria-label="Question file"]'), JSON.stringify({ questions: [good, bad] }));
   await wait();
   assert.equal(stored(w).extraBank.length, 1);
-  assert.match($(w, 'main').textContent, /Question bank \(133 questions\)/);
+  assert.match($(w, 'main').textContent, /Question bank \(253 questions\)/);
   assert.match($(w, '#toast').textContent, /Added 1 questions \(1 rejected\)/);
 
   fileInput(w, $(w, 'input[aria-label="Question file"]'), 'not json at all');
@@ -214,11 +214,18 @@ test('corrupt saved data is backed up and the app still starts', () => {
   assert.equal(options(w).length, 4);
 });
 
-test('month 2 without level-2 questions falls back to level 1 and says so', () => {
+test('month 3 without level-3 questions falls back to level 2 and says so', () => {
+  const st = { version: 1, startDate: '2026-11-22', extraBank: [], days: {} };
+  const w = boot({ today: '2027-01-23', storage: { [KEY]: JSON.stringify(st) } });
+  assert.match($(w, '.notice').textContent, /no unused level 3/);
+  assert.equal(stored(w).days['2027-01-23'].level, 2);
+});
+
+test('month 2 shows level-2 questions without a notice', () => {
   const st = { version: 1, startDate: '2026-11-22', extraBank: [], days: {} };
   const w = boot({ today: '2026-12-23', storage: { [KEY]: JSON.stringify(st) } });
-  assert.match($(w, '.notice').textContent, /no unused level 2/);
-  assert.equal(stored(w).days['2026-12-23'].level, 1);
+  assert.equal($(w, '.notice'), null);
+  assert.equal(stored(w).days['2026-12-23'].level, 2);
 });
 
 

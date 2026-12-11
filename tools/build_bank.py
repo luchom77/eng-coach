@@ -14,7 +14,7 @@ sys.path.insert(0, str(HERE))
 from bank_src import QUESTIONS  # noqa: E402
 
 OUT = HERE.parent / "data" / "bank.js"
-BUNDLED_BATCHES = {"base", "fundamentals-2"}  # extra batches are exported as importable .json files instead
+BUNDLED_BATCHES = {"base", "fundamentals-2", "core-principles"}  # extra batches are exported as importable .json files instead
 LEADING_NUMBER = re.compile(r"^\s*([-−]?\d+(?:\.\d+)?)")
 # "option B", "answer C", or an "A) ..." style label (but not a unit like "(A)" for ampere)
 LETTER_REF = re.compile(r"\b(?:option|answer|choice)\s+[A-D]\b|(?:^|\s)[A-D]\)\s", re.I)
