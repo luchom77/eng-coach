@@ -1,6 +1,6 @@
 /* Engineering Coach - app logic. Pure functions, no DOM, so it can be tested in Node.
  *
- * state = { version: 1, startDate: 'YYYY-MM-DD', perDay: 3, days: { key: day }, extraBank: [] }
+ * state = { version: 1, startDate: 'YYYY-MM-DD', perDay: 3, maxLevel: null, days: { key: day }, extraBank: [] }
  *   key = 'YYYY-MM-DD' for the first question of a day, 'YYYY-MM-DD#2' for the second, and so on.
  *   Data saved before several questions a day existed has only first-question keys and still works.
  * day   = a snapshot of the question as shown (options already shuffled), plus your answer.
@@ -49,6 +49,13 @@
     var n = Math.round(Number(state.perDay));
     if (!isFinite(n)) return DEFAULT_PER_DAY;
     return Math.min(Math.max(n, 1), MAX_PER_DAY);
+  }
+  /* Optional ceiling on the level (state.maxLevel, 1-5). Unset means the level keeps rising each month. */
+  function levelCapOf(state) {
+    if (!state || state.maxLevel === undefined || state.maxLevel === null) return MAX_LEVEL;
+    var n = Math.round(Number(state.maxLevel));
+    if (!isFinite(n)) return MAX_LEVEL;
+    return Math.min(Math.max(n, 1), MAX_LEVEL);
   }
   function slotKey(dateISO, slot) { return slot > 1 ? dateISO + '#' + slot : dateISO; }
   function slotFromKey(key) {
@@ -190,7 +197,7 @@
     rng = rng || Math.random;
     var perDay = perDayOf(state);
     var topic = topicFor(todayISO, state.startDate);
-    var wanted = levelFor(todayISO, state.startDate);
+    var wanted = Math.min(levelFor(todayISO, state.startDate), levelCapOf(state));
     var have = {};
     dayQuestions(state, todayISO).forEach(function (d) { have[d.slot] = true; });
     var created = false, problem = null;
@@ -335,7 +342,7 @@
   return {
     LEVEL_NAMES: LEVEL_NAMES, MAX_LEVEL: MAX_LEVEL, LETTERS: LETTERS, TOPICS: TOPICS,
     localISO: localISO, topicFor: topicFor, monthsElapsed: monthsElapsed, monthNumber: monthNumber, levelFor: levelFor,
-    DEFAULT_PER_DAY: DEFAULT_PER_DAY, MAX_PER_DAY: MAX_PER_DAY, perDayOf: perDayOf, slotKey: slotKey,
+    DEFAULT_PER_DAY: DEFAULT_PER_DAY, MAX_PER_DAY: MAX_PER_DAY, perDayOf: perDayOf, levelCapOf: levelCapOf, slotKey: slotKey,
     dayQuestions: dayQuestions, dayScore: dayScore,
     newState: newState, isState: isState, validateBank: validateBank, mergeBanks: mergeBanks, bankSummary: bankSummary,
     assignToday: assignToday, answerDay: answerDay, monthStats: monthStats, monthLabel: monthLabel,

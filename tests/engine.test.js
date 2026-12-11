@@ -314,3 +314,35 @@ test('a full month of level 2 at 3 a day never repeats a question', () => {
   }
   assert.equal(seen.size, 93);
 });
+
+test('levelCapOf: unset means no cap, otherwise clamped to 1-5', () => {
+  assert.equal(E.levelCapOf({}), 5);
+  assert.equal(E.levelCapOf({ maxLevel: null }), 5);
+  assert.equal(E.levelCapOf({ maxLevel: 'x' }), 5);
+  assert.equal(E.levelCapOf({ maxLevel: 2 }), 2);
+  assert.equal(E.levelCapOf({ maxLevel: 0 }), 1);
+  assert.equal(E.levelCapOf({ maxLevel: 9 }), 5);
+});
+
+test('with the level held at 2, January to March (90 days at 3 a day) use 270 different level-2 questions', () => {
+  const st = E.newState('2026-12-01'); st.maxLevel = 2;
+  const seen = new Set();
+  for (let i = 0; i < 90; i++) {
+    const date = addDays('2027-01-01', i);
+    E.assignToday(st, BANK, date, Math.random).days.forEach((d) => {
+      assert.equal(d.level, 2);
+      assert.equal(d.notice, null);
+      assert.ok(!seen.has(d.qid), 'repeat ' + d.qid + ' on ' + date);
+      seen.add(d.qid);
+    });
+  }
+  assert.equal(seen.size, 270);
+});
+
+test('without the cap, February wants level 3 and falls back to level 2 with a notice', () => {
+  const st = E.newState('2026-12-01');
+  const r = E.assignToday(st, BANK, '2027-02-10', seeded(2));
+  assert.equal(r.day.level, 2);
+  assert.equal(r.day.wantedLevel, 3);
+  assert.match(r.notice, /level 3/);
+});

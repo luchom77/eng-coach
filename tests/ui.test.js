@@ -125,7 +125,7 @@ test('settings: bank counts, reminder, backup controls are present', () => {
   const w = boot();
   tab(w, 'settings');
   const text = $(w, 'main').textContent;
-  assert.match(text, /Question bank \(252 questions\)/);
+  assert.match(text, /Question bank \(402 questions\)/);
   assert.match(text, /Daily reminder/);
   assert.match(text, /Export backup/);
   assert.match(text, /Program start date/);
@@ -141,7 +141,7 @@ test('importing a question file adds valid questions and rejects bad ones', asyn
   fileInput(w, $(w, 'input[aria-label="Question file"]'), JSON.stringify({ questions: [good, bad] }));
   await wait();
   assert.equal(stored(w).extraBank.length, 1);
-  assert.match($(w, 'main').textContent, /Question bank \(253 questions\)/);
+  assert.match($(w, 'main').textContent, /Question bank \(403 questions\)/);
   assert.match($(w, '#toast').textContent, /Added 1 questions \(1 rejected\)/);
 
   fileInput(w, $(w, 'input[aria-label="Question file"]'), 'not json at all');
@@ -302,4 +302,21 @@ test('an old single-question save upgrades: its answer is kept and two more ques
   assert.equal($$(w2, '.chip').length, 3);
   assert.equal($$(w2, '.chip')[0].textContent, 'Q1 ✓');
   assert.equal($$(w2, '.chip.current')[0].textContent.slice(0, 2), 'Q2');
+});
+
+test('settings: staying at a level keeps later months on it, without a notice', () => {
+  const st = { version: 1, startDate: '2026-12-01', extraBank: [], days: {} };
+  const w = boot({ today: '2027-02-10', storage: { [KEY]: JSON.stringify(st) } });
+  assert.equal(stored(w).days['2027-02-10'].level, 2);   // month 3 would want level 3 and fall back
+  assert.ok($(w, '.notice'));
+  tab(w, 'settings');
+  const sel = $(w, 'select[aria-label="Highest level to use"]');
+  assert.equal(sel.value, '');
+  sel.value = '2';
+  $$(w, 'button').find((b) => b.textContent === 'Apply level').click();
+  assert.equal(stored(w).maxLevel, 2);
+  const w2 = boot({ today: '2027-02-11', storage: { [KEY]: JSON.stringify(stored(w)) } });
+  assert.equal($(w2, '.notice'), null);
+  assert.equal(stored(w2).days['2027-02-11'].level, 2);
+  assert.equal(stored(w2).days['2027-02-11'].wantedLevel, 2);
 });

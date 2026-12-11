@@ -302,6 +302,20 @@
           render();
         } }))));
 
+    // level ceiling
+    var capSel = h('select', { 'aria-label': 'Highest level to use' }, [h('option', { value: '', selected: E.levelCapOf(state) === E.MAX_LEVEL, text: 'Automatic (rises each month)' })]
+      .concat([1, 2, 3, 4].map(function (n) {
+        return h('option', { value: String(n), selected: E.levelCapOf(state) === n, text: 'Stay at level ' + n + ' (' + E.LEVEL_NAMES[n - 1] + ')' });
+      })));
+    wrap.appendChild(h('div', { class: 'card' }, h('h2', { text: 'Difficulty level' }),
+      h('p', { class: 'muted', text: 'Normally the level goes up one step each month. Choose a level to stay on it until you have more questions. Questions already shown today are kept.' }),
+      h('div', { class: 'row' }, capSel,
+        h('button', { type: 'button', class: 'secondary', text: 'Apply level', onclick: function () {
+          state.maxLevel = capSel.value ? Number(capSel.value) : null; save(); viewSlot = null;
+          toast(state.maxLevel ? 'Staying at level ' + state.maxLevel : 'Level rises monthly');
+          render();
+        } }))));
+
     // program start
     var startInput = h('input', { type: 'date', value: state.startDate, 'aria-label': 'Program start date' });
     wrap.appendChild(h('div', { class: 'card' }, h('h2', { text: 'Program start date' }),

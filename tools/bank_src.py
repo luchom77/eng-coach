@@ -229,3 +229,5 @@ q(1, E, S, "Which component allows current to flow in essentially only one direc
 import bank_fundamentals_2  # noqa: E402,F401
 import bank_core_m  # noqa: E402,F401
 import bank_core_e  # noqa: E402,F401
+import bank_core_m2  # noqa: E402,F401
+import bank_core_e2  # noqa: E402,F401

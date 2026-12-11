@@ -13,16 +13,17 @@ laptop or paid account needed once it is installed.
 
 ## What is included, and what is not (read this)
 
-- The app ships with **252 questions**: 132 at level 1 (Fundamentals, 66 per topic) and **120 at level 2
-  (Core principles, 60 per topic)**. At 3 a day, a month uses about 45 per topic, so each level
-  lasts a month with a little to spare. Levels 3 to 5 still need to be written. When a level has no
-  unused questions the app shows the next lower level and tells you so on screen; once everything has
-  been seen it starts repeating the oldest ones.
+- The app ships with **402 questions**: 132 at level 1 (Fundamentals, 66 per topic) and **270 at level 2
+  (Core principles, 135 per topic)**. At 3 a day, a month uses about 45 per topic, so level 2 covers
+  three months (for example January to March). Levels 3 to 5 still need to be written.
+- **Staying on a level:** normally the level rises one step each month. In *Settings > Difficulty level*
+  choose "Stay at level 2" to hold it there until you have level-3 questions, then set it back to
+  Automatic. Without this, a month whose level has no questions shows a notice and uses the level below.
 - Each day: Q1, Q2, Q3 chips at the top. Answer one, tap *Next question*, and after the last one you
   get a summary. Tap a chip to review any question. Reports label wrong answers like `2026-11-22 Q2`.
 - New questions are added from *Settings > Add more questions* by importing a `.json` file. You do
   not need to re-install the app.
-- Questions are multiple choice, text only. The arithmetic in 182 of the 252 questions was checked by
+- Questions are multiple choice, text only. The arithmetic in 308 of the 402 questions was checked by
   script at build time, but please skim the explanations yourself: if one looks wrong, trust a
   textbook and tell me.
 
@@ -70,11 +71,10 @@ python3 tools/build_bank.py --json level2.json --min-level 2   # file to import 
 python3 tools/make_dist.py                          # refresh dist/ if you want to re-host
 ```
 
-Questions are grouped in batches (see `tools/bank_fundamentals_2.py`). The `base`, `fundamentals-2` and `core-principles` batches are bundled into
+Questions are grouped in batches (see `tools/bank_fundamentals_2.py`). The `base`, `fundamentals-2`, `core-principles` and `core-principles-2` batches are bundled into
 the app; any other batch is exported as an importable file, for example
 `python3 tools/build_bank.py --json question-packs/fundamentals-100.json --batch fundamentals-2`.
-`question-packs/fundamentals-100.json` and `question-packs/core-principles-120.json` are the same questions as
-importable files; they are already bundled, so do not import them again.
+`question-packs/*.json` hold the same questions as importable files; they are already bundled, so do not import them again.
 
 Import the `.json` on the phone under *Settings > Add more questions*. Rows for each level and
 topic in that screen show how many questions you have. Aim for about 15 x (questions per day) per topic per level, i.e. 45 at 3 a day.
@@ -83,7 +83,7 @@ topic in that screen show how many questions you have. Aim for about 15 x (quest
 
 ```bash
 npm install        # once, installs the test browser simulator (jsdom)
-npm test           # 46 tests: logic and interface
+npm test           # 50 tests: logic and interface
 ```
 
 ## Files
