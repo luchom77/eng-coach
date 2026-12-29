@@ -187,6 +187,30 @@ test('report text lists wrong answers with the correct answer and explanation', 
   assert.match(E.reportText(st, 2026, 10, '2026-11-30'), /No questions this month/);
 });
 
+test('wrong answers are grouped by level, lowest level first, oldest first inside a level', () => {
+  const mk = (date, slot, level, topic) => ({
+    date, slot, topic, subtopic: 'Sub ' + level, level, question: 'Q ' + date + ' ' + level,
+    options: ['a', 'b', 'c', 'd'], correct: 'A', answer: 'B', isCorrect: false, explanation: 'Because ' + level
+  });
+  const st = E.newState('2026-11-22');
+  st.days['2026-11-22'] = mk('2026-11-22', 1, 2, 'Mechanical');
+  st.days['2026-11-23'] = mk('2026-11-23', 1, 1, 'Electrical');
+  st.days['2026-11-24'] = mk('2026-11-24', 1, 2, 'Electrical');
+  st.days['2026-11-24#2'] = mk('2026-11-24', 2, 1, 'Mechanical');
+  const groups = E.groupByLevel(E.monthStats(st, 2026, 11, '2026-11-30').wrong);
+  assert.deepEqual(groups.map(g => g.level), [1, 2]);
+  assert.deepEqual(groups[0].items.map(d => d.date + '#' + d.slot), ['2026-11-23#1', '2026-11-24#2']);
+  assert.deepEqual(groups[1].items.map(d => d.date + '#' + d.slot), ['2026-11-22#1', '2026-11-24#1']);
+  const text = E.reportText(st, 2026, 11, '2026-11-30');
+  const i1 = text.indexOf('--- LEVEL 1 (2 wrong) ---'), i2 = text.indexOf('--- LEVEL 2 (2 wrong) ---');
+  assert.ok(i1 > 0 && i2 > i1);
+  assert.ok(text.indexOf('Q 2026-11-24 2') > i2); // a level-2 question sits under the level-2 heading
+  assert.ok(text.indexOf('Q 2026-11-23 1') > i1 && text.indexOf('Q 2026-11-23 1') < i2); // a level-1 question sits under level 1
+  assert.match(text, /\n1\. \[2026-11-23 Q1 \| Electrical \| Sub 1\]/); // numbering runs 1..4 across the levels
+  assert.match(text, /\n4\. \[2026-11-24 Q1 \| Electrical \| Sub 2\]/);
+  assert.deepEqual(E.groupByLevel([]), []);
+});
+
 test('report stays correct even if the bank is later replaced', () => {
   const st = playedState();
   const before = E.reportText(st, 2026, 11, '2026-11-30');

@@ -236,13 +236,16 @@
 
     if (s.wrong.length) {
       wrap.appendChild(h('h3', { text: 'Questions you got wrong (' + s.wrong.length + ')' }));
-      s.wrong.forEach(function (d) {
-        wrap.appendChild(h('details', null,
-          h('summary', { text: d.date + ' Q' + slotOf(d) + ' · ' + d.topic + ' · ' + d.subtopic }),
-          h('p', { class: 'q', text: d.question }),
-          h('p', { class: 'miss', text: 'Your answer: ' + d.answer + ') ' + d.options[E.LETTERS.indexOf(d.answer)] }),
-          h('p', { class: 'right', text: 'Correct answer: ' + d.correct + ') ' + d.options[E.LETTERS.indexOf(d.correct)] }),
-          h('p', { text: d.explanation })));
+      E.groupByLevel(s.wrong).forEach(function (g) {
+        wrap.appendChild(h('h4', { class: 'levelhead', text: 'Level ' + g.level + ' (' + g.items.length + ' wrong)' }));
+        g.items.forEach(function (d) {
+          wrap.appendChild(h('details', null,
+            h('summary', { text: d.date + ' Q' + slotOf(d) + ' · ' + d.topic + ' · ' + d.subtopic }),
+            h('p', { class: 'q', text: d.question }),
+            h('p', { class: 'miss', text: 'Your answer: ' + d.answer + ') ' + d.options[E.LETTERS.indexOf(d.answer)] }),
+            h('p', { class: 'right', text: 'Correct answer: ' + d.correct + ') ' + d.options[E.LETTERS.indexOf(d.correct)] }),
+            h('p', { text: d.explanation })));
+        });
       });
     } else if (s.answered.length) {
       wrap.appendChild(h('p', { class: 'right', text: 'No wrong answers this month. Excellent.' }));

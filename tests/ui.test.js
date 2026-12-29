@@ -114,6 +114,23 @@ test('report tab lists what you got wrong, with the right answer and why', () =>
   assert.ok($$(w, 'button').some((b) => /Copy report/.test(b.textContent)));
 });
 
+test('report groups the wrong answers under a heading for each level', () => {
+  const w = boot();
+  const st = stored(w);
+  const base = st.days['2026-11-22'];
+  const mk = (date, slot, level) => Object.assign({}, base, { date, slot, level, correct: 'A', answer: 'B', isCorrect: false, question: 'LVQ ' + date + ' L' + level });
+  st.days['2026-11-22'] = mk('2026-11-22', 1, 2);
+  st.days['2026-11-23'] = mk('2026-11-23', 1, 1);
+  st.days['2026-11-24'] = mk('2026-11-24', 1, 2);
+  w.localStorage.setItem(KEY, JSON.stringify(st));
+  const w2 = boot({ storage: { [KEY]: JSON.stringify(st) } });
+  tab(w2, 'report');
+  const heads = $$(w2, '.levelhead').map((e) => e.textContent);
+  assert.deepEqual(heads, ['Level 1 (1 wrong)', 'Level 2 (2 wrong)']);
+  const order = Array.from($(w2, 'main').querySelectorAll('.levelhead, details .q')).map((e) => e.textContent).filter((t) => /^(Level|LVQ)/.test(t));
+  assert.deepEqual(order, ['Level 1 (1 wrong)', 'LVQ 2026-11-23 L1', 'Level 2 (2 wrong)', 'LVQ 2026-11-22 L2', 'LVQ 2026-11-24 L2']);
+});
+
 test('report with no activity says so instead of breaking', () => {
   const w = boot();
   tab(w, 'report');

@@ -7,7 +7,7 @@ laptop or paid account needed once it is installed.
 - **Difficulty:** one level per month: 1 Fundamentals, 2 Core principles, 3 Applied, 4 Design and
   trade-offs, 5 Advanced. It stays at level 5 afterwards.
 - **After you answer:** right or wrong, the correct answer, and an explanation.
-- **Monthly report:** wrong answers with the correct answer and why, unanswered questions, weak
+- **Monthly report:** wrong answers grouped by level (Level 1, Level 2, ...) with the correct answer and why, unanswered questions, weak
   subtopics and a score by topic. Open the *Report* tab any time; copy it as text if you like.
 - **Privacy:** everything is stored only on your phone. Nothing is sent anywhere.
 
@@ -83,7 +83,7 @@ topic in that screen show how many questions you have. Aim for about 15 x (quest
 
 ```bash
 npm install        # once, installs the test browser simulator (jsdom)
-npm test           # 50 tests: logic and interface
+npm test           # 52 tests: logic and interface
 ```
 
 ## Files

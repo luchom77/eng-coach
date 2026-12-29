@@ -282,6 +282,15 @@
     });
   }
 
+  // Groups answered-wrong (or any) questions by level: [{level, items}] with the lowest level first.
+  // Inside a level the questions keep their order (oldest first).
+  function groupByLevel(items) {
+    var map = {};
+    items.forEach(function (d) { (map[d.level] = map[d.level] || []).push(d); });
+    return Object.keys(map).map(Number).sort(function (a, b) { return a - b; })
+      .map(function (l) { return { level: l, items: map[l] }; });
+  }
+
   function slotLabel(d) { return d.date + ' Q' + (d.slot || 1); }
   function pct(right, total) { return total ? Math.round(100 * right / total) + '%' : '-'; }
   function optionText(day, letter) { return letter + ') ' + day.options[LETTERS.indexOf(letter)]; }
@@ -304,9 +313,14 @@
     if (s.weak.length) out.push('', 'Weak spots to revisit: ' + s.weak.map(function (w) { return w[0] + ' (' + w[1] + ')'; }).join('; '));
     if (s.wrong.length) {
       out.push('', 'QUESTIONS YOU GOT WRONG (' + s.wrong.length + ')');
-      s.wrong.forEach(function (d, i) {
-        out.push('', (i + 1) + '. [' + slotLabel(d) + ' | ' + d.topic + ' | level ' + d.level + ' | ' + d.subtopic + ']', d.question,
-          'Your answer: ' + optionText(d, d.answer), 'Correct answer: ' + optionText(d, d.correct), 'Why: ' + d.explanation);
+      var n = 0;
+      groupByLevel(s.wrong).forEach(function (g) {
+        out.push('', '--- LEVEL ' + g.level + ' (' + g.items.length + ' wrong) ---');
+        g.items.forEach(function (d) {
+          n += 1;
+          out.push('', n + '. [' + slotLabel(d) + ' | ' + d.topic + ' | ' + d.subtopic + ']', d.question,
+            'Your answer: ' + optionText(d, d.answer), 'Correct answer: ' + optionText(d, d.correct), 'Why: ' + d.explanation);
+        });
       });
     } else if (s.answered.length) out.push('', 'No wrong answers this month. Excellent.');
     if (s.skipped.length) {
@@ -346,6 +360,6 @@
     dayQuestions: dayQuestions, dayScore: dayScore,
     newState: newState, isState: isState, validateBank: validateBank, mergeBanks: mergeBanks, bankSummary: bankSummary,
     assignToday: assignToday, answerDay: answerDay, monthStats: monthStats, monthLabel: monthLabel,
-    availableMonths: availableMonths, reportText: reportText, makeIcs: makeIcs
+    availableMonths: availableMonths, groupByLevel: groupByLevel, reportText: reportText, makeIcs: makeIcs
   };
 });
